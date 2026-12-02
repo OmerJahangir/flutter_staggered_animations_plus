@@ -3,7 +3,7 @@ description: >
   Easily add staggered animations to ListView, GridView, Column and Row
   children. A Dart 3 fork of flutter_staggered_animations with lighter
   per-frame animation work.
-version: 1.0.4
+version: 1.0.5
 
 repository: https://github.com/OmerJahangir/flutter_staggered_animations_plus
 issue_tracker: https://github.com/OmerJahangir/flutter_staggered_animations_plus/issues

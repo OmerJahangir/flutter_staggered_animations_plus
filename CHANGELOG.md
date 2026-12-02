@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.5
+
+- Verified with Flutter 3.50 / Dart 3.14 (no package code changes needed). The package only uses Flutter's widgets layer, so it is unaffected by the deprecation of `package:flutter/material.dart` and `package:flutter/cupertino.dart`
+- Updated the example Android build to AGP 9.3.1, Kotlin 2.4.20 and Gradle 9.5.0
+
 ## 1.0.4
 
 Performance improvements that cut per-frame animation work. Animations look exactly the same.
